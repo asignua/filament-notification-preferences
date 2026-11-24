@@ -3,7 +3,9 @@
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/asignua/filament-notification-preferences.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-notification-preferences)
 [![Tests](https://img.shields.io/github/actions/workflow/status/asignua/filament-notification-preferences/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/asignua/filament-notification-preferences/actions/workflows/tests.yml)
+[![Total Downloads](https://img.shields.io/packagist/dt/asignua/filament-notification-preferences.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-notification-preferences)
 [![License](https://img.shields.io/packagist/l/asignua/filament-notification-preferences.svg?style=flat-square)](https://github.com/asignua/filament-notification-preferences/blob/main/LICENSE.md)
+[![Plumb score](https://plumbphp.dev/badges/asignua/filament-notification-preferences/composite.svg)](https://plumbphp.dev/asignua/filament-notification-preferences)
 
 <img class="filament-hidden" src="https://raw.githubusercontent.com/asignua/filament-notification-preferences/v1.0.0/art/cover.jpg" alt="Filament Notification Preferences">
 
@@ -201,6 +203,8 @@ See [CHANGELOG.md](CHANGELOG.md).
 - [Redirects](https://filamentphp.com/plugins/asign-redirects) - redirects and the 404 log
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
+
+Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
 
 ## License
 
