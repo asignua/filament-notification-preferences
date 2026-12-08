@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace Asignua\FilamentNotificationPreferences\Tests;
 
+use Carbon\CarbonImmutable;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Date;
 use Workbench\App\Models\User;
 
 abstract class TestCase extends BaseTestCase
@@ -14,8 +16,20 @@ abstract class TestCase extends BaseTestCase
         refreshTestDatabase as protected refreshInMemoryDatabase;
     }
 
+    protected function tearDown(): void
+    {
+        parent::tearDown();
+
+        Date::useDefault();
+    }
+
     protected function setUp(): void
     {
+        // Apps may opt into immutable dates; CI runs the suite that way too.
+        if (getenv('FILAMENT_TEST_IMMUTABLE_DATES') === '1') {
+            Date::use(CarbonImmutable::class);
+        }
+
         parent::setUp();
 
         $this->actingAs(User::factory()->create());
