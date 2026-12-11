@@ -27,7 +27,7 @@ Laravel's `NotificationSending` event then cancels what the recipient turned off
 
 ## Screenshots
 
-![The matrix](https://raw.githubusercontent.com/asignua/filament-notification-preferences/v1.0.0/art/matrix.jpg)
+![The notification preferences matrix: each notification by Email, In-app and SMS, in groups with Enable all / Disable all, and a required security alert](https://raw.githubusercontent.com/asignua/filament-notification-preferences/v1.0.0/art/matrix.jpg)
 
 ![Dark mode](https://raw.githubusercontent.com/asignua/filament-notification-preferences/v1.0.0/art/matrix-dark.jpg)
 
